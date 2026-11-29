@@ -4,7 +4,6 @@
 
 
 .parcel-header-container{
-    // border: 3px solid green;
 
     display: flex;
     flex-direction: column;
@@ -15,7 +14,6 @@
         display: flex;
         flex-direction: row;
         gap: 1rem;
-        // border: 2px solid black;
         align-items: center;
         
 
@@ -28,7 +26,7 @@
             }
         }
         h4{
-            font-size: 1.5rem;
+            font-size: 1.8rem;
             letter-spacing: 0.2px;
             word-spacing: 0.2px;
             font-weight: 600;
@@ -70,11 +68,11 @@
             gap: 1.6rem;
 
             h4{
-                font-size: 1.8rem;
+                font-size: 2.1rem;
                 letter-spacing: 0.3px;
             }
             p{
-                font-size: 1.2rem;
+                font-size: 1.5rem;
                 letter-spacing: 0.2px;
                 word-spacing: 0.4px;
                 color: $border-color;
@@ -90,7 +88,7 @@
             border-radius: 5px;
             background-color: $accent-sec;
             p{
-                font-size: 1.2rem;
+                font-size: 1.5rem;
                 letter-spacing: 0.2px;
                 color: $veyro-deep-teal;
                 font-weight: 700;
@@ -156,7 +154,7 @@
     p {
         margin: 0;
         max-width: 6rem;
-        font-size: 0.85rem;
+        font-size: 1.15rem;
         font-weight: 600;
         line-height: 1.4;
         color: $veyro-deep-teal;
@@ -208,7 +206,7 @@
         gap: 1.5rem;
 
         .go-back h4 {
-            font-size: 1.35rem;
+            font-size: 1.65rem;
         }
 
         .parcel-header-texts {
@@ -232,8 +230,8 @@
                 gap: 0.35rem;
                 flex: 1;
 
-                h4 { font-size: 1.55rem; }
-                p { font-size: 0.95rem; }
+                h4 { font-size: 1.85rem; }
+                p { font-size: 1.25rem; }
             }
 
             .status {
@@ -242,7 +240,7 @@
                 height: 2rem;
                 padding: 0 0.8rem;
 
-                p { font-size: 0.9rem; }
+                p { font-size: 1.2rem; }
             }
         }
 
@@ -254,7 +252,7 @@
 
     .progress-stage p {
         max-width: none;
-        font-size: 0.9rem;
+        font-size: 1.2rem;
     }
 }
 
@@ -263,8 +261,8 @@
         gap: 1.25rem;
 
         .parcel-header-texts {
-            .texts h4 { font-size: 1.7rem; }
-            .texts p { font-size: 1rem; }
+            .texts h4 { font-size: 2rem; }
+            .texts p { font-size: 1.3rem; }
         }
 
         .parcel-header-UI {
@@ -280,7 +278,7 @@
             height: 1.85rem;
         }
 
-        p { font-size: 0.92rem; }
+        p { font-size: 1.22rem; }
     }
 
     .progress-line {

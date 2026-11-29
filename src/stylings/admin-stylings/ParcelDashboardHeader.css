@@ -26,7 +26,7 @@
   cursor: pointer;
 }
 .parcel-header-container .go-back h4 {
-  font-size: 1.5rem;
+  font-size: 1.8rem;
   letter-spacing: 0.2px;
   word-spacing: 0.2px;
   font-weight: 600;
@@ -61,11 +61,11 @@
   gap: 1.6rem;
 }
 .parcel-header-container .parcel-header-texts .texts h4 {
-  font-size: 1.8rem;
+  font-size: 2.1rem;
   letter-spacing: 0.3px;
 }
 .parcel-header-container .parcel-header-texts .texts p {
-  font-size: 1.2rem;
+  font-size: 1.5rem;
   letter-spacing: 0.2px;
   word-spacing: 0.4px;
   color: rgb(83, 119, 119);
@@ -80,7 +80,7 @@
   background-color: #9fe6c8;
 }
 .parcel-header-container .parcel-header-texts .status p {
-  font-size: 1.2rem;
+  font-size: 1.5rem;
   letter-spacing: 0.2px;
   color: #205068;
   font-weight: 700;
@@ -139,7 +139,7 @@
 .progress-stage p {
   margin: 0;
   max-width: 6rem;
-  font-size: 0.85rem;
+  font-size: 1.15rem;
   font-weight: 600;
   line-height: 1.4;
   color: #205068;
@@ -179,7 +179,7 @@
     gap: 1.5rem;
   }
   .parcel-header-container .go-back h4 {
-    font-size: 1.35rem;
+    font-size: 1.65rem;
   }
   .parcel-header-container .parcel-header-texts {
     justify-content: flex-start;
@@ -201,10 +201,10 @@
     flex: 1;
   }
   .parcel-header-container .parcel-header-texts .texts h4 {
-    font-size: 1.55rem;
+    font-size: 1.85rem;
   }
   .parcel-header-container .parcel-header-texts .texts p {
-    font-size: 0.95rem;
+    font-size: 1.25rem;
   }
   .parcel-header-container .parcel-header-texts .status {
     width: auto;
@@ -213,7 +213,7 @@
     padding: 0 0.8rem;
   }
   .parcel-header-container .parcel-header-texts .status p {
-    font-size: 0.9rem;
+    font-size: 1.2rem;
   }
   .parcel-header-container .parcel-header-UI {
     border-radius: 0.65rem;
@@ -221,7 +221,7 @@
   }
   .progress-stage p {
     max-width: none;
-    font-size: 0.9rem;
+    font-size: 1.2rem;
   }
 }
 @media (min-width: 1024px) {
@@ -229,10 +229,10 @@
     gap: 1.25rem;
   }
   .parcel-header-container .parcel-header-texts .texts h4 {
-    font-size: 1.7rem;
+    font-size: 2rem;
   }
   .parcel-header-container .parcel-header-texts .texts p {
-    font-size: 1rem;
+    font-size: 1.3rem;
   }
   .parcel-header-container .parcel-header-UI {
     padding: 1.4rem 1.75rem;
@@ -245,7 +245,7 @@
     height: 1.85rem;
   }
   .progress-stage p {
-    font-size: 0.92rem;
+    font-size: 1.22rem;
   }
   .progress-line {
     top: 0.92rem;

@@ -51,20 +51,20 @@
     h3 {
         margin: 0 0 0.9rem;
         color: $veyro-deep-teal;
-        font-size: 1.15rem;
+        font-size: 1.45rem;
         font-weight: 700;
     }
 
     p {
         margin: 0.55rem 0;
         color: $muted-gray;
-        font-size: 0.9rem;
+        font-size: 1.2rem;
         line-height: 1.55;
     }
 
     small {
         color: $muted-gray;
-        font-size: 0.8rem;
+        font-size: 1.1rem;
     }
 }
 
@@ -73,7 +73,7 @@
     align-items: center;
     gap: 0.65rem;
     color: $veyro-deep-teal;
-    font-size: 0.95rem;
+    font-size: 1.25rem;
 }
 
 .status-indicator,
@@ -113,9 +113,9 @@
     .parcel-side-card {
         padding: 1rem;
 
-        h3 { font-size: 1rem; }
-        p { font-size: 0.82rem; }
-        small { font-size: 0.75rem; }
+        h3 { font-size: 1.3rem; }
+        p { font-size: 1.12rem; }
+        small { font-size: 1.05rem; }
     }
 }
 
@@ -137,7 +137,7 @@
     .parcel-side-card {
         padding: 1.1rem;
 
-        h3 { font-size: 1.05rem; }
-        p { font-size: 0.85rem; }
+        h3 { font-size: 1.35rem; }
+        p { font-size: 1.15rem; }
     }
 }

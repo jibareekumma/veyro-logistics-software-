@@ -1,5 +1,4 @@
 
-
 @import "../Variable.scss";
 
 .parcel-header-container .parcel-header-texts .status.exception {
@@ -19,13 +18,13 @@
 
     h4 {
         margin: 0;
-        font-size: 1.6rem;
+        font-size: 1.9rem;
         color: $veyro-deep-teal;
     }
 
     p {
         margin: 0;
-        font-size: 1.25rem;
+        font-size: 1.55rem;
         color: $muted-gray;
     }
 
@@ -36,7 +35,7 @@
         border-radius: 0.4rem;
         color: $veyro-white;
         font-family: inherit;
-        font-size: 1.2rem;
+        font-size: 1.5rem;
         font-weight: 600;
         cursor: pointer;
     }
@@ -46,7 +45,7 @@
 
     .action-note {
         margin: 0 0 1rem;
-        font-size: 1.2rem;
+        font-size: 1.5rem;
         line-height: 1.5;
         color: $muted-gray;
     }
@@ -67,7 +66,7 @@
         gap: 0.35rem;
 
         label {
-            font-size: 1.15rem;
+            font-size: 1.45rem;
             font-weight: 600;
             color: $veyro-deep-teal;
         }
@@ -82,7 +81,7 @@
             border-radius: 0.4rem;
             color: $veyro-near-black;
             font-family: inherit;
-            font-size: 1.2rem;
+            font-size: 1.5rem;
             box-sizing: border-box;
             resize: vertical;
 
@@ -95,7 +94,7 @@
 
     .field-error {
         margin: 0;
-        font-size: 1.1rem;
+        font-size: 1.4rem;
         color: #dc2626;
     }
 
@@ -111,7 +110,7 @@
             border-radius: 0.4rem;
             color: $veyro-white;
             font-family: inherit;
-            font-size: 1.15rem;
+            font-size: 1.45rem;
             font-weight: 600;
             cursor: pointer;
 
@@ -137,7 +136,7 @@
 
     .field-error {
         margin: 0 0 0.6rem;
-        font-size: 1.1rem;
+        font-size: 1.4rem;
         color: #dc2626;
     }
 
@@ -171,7 +170,7 @@
             border-radius: 0.35rem;
             color: $veyro-deep-teal;
             font-family: inherit;
-            font-size: 1.1rem;
+            font-size: 1.4rem;
             font-weight: 600;
             cursor: pointer;
 
@@ -194,6 +193,7 @@
         margin-top: 0.4rem;
 
         input,
+        select,
         textarea {
             width: 100%;
             padding: 0.5rem 0.6rem;
@@ -202,7 +202,7 @@
             border-radius: 0.35rem;
             color: $veyro-near-black;
             font-family: inherit;
-            font-size: 1.15rem;
+            font-size: 1.45rem;
             box-sizing: border-box;
             resize: vertical;
 
@@ -217,40 +217,41 @@
 @media (min-width: 768px) {
 
     .parcel-lookup-error {
-        h4 { font-size: 1.3rem; }
-        p { font-size: 0.95rem; }
-        button { font-size: 0.9rem; }
+        h4 { font-size: 1.6rem; }
+        p { font-size: 1.25rem; }
+        button { font-size: 1.2rem; }
     }
 
     .parcel-actions-section .action-note {
-        font-size: 0.9rem;
+        font-size: 1.2rem;
     }
 
     .parcel-inline-form {
         .form-field {
-            label { font-size: 0.85rem; }
+            label { font-size: 1.15rem; }
 
             input,
             select,
             textarea {
-                font-size: 0.9rem;
+                font-size: 1.2rem;
             }
         }
 
-        .field-error { font-size: 0.8rem; }
+        .field-error { font-size: 1.1rem; }
 
-        .form-buttons button { font-size: 0.85rem; }
+        .form-buttons button { font-size: 1.15rem; }
     }
 
     .tracking-section {
-        .field-error { font-size: 0.8rem; }
+        .field-error { font-size: 1.1rem; }
 
-        .event-tools button { font-size: 0.8rem; }
+        .event-tools button { font-size: 1.1rem; }
 
         .event-edit {
             input,
+            select,
             textarea {
-                font-size: 0.88rem;
+                font-size: 1.18rem;
             }
         }
     }

@@ -7,13 +7,14 @@ import { getOverview, getStaff, inviteStaff, getParcel } from '../../api/admin'
 
 import AdminHeader from "./AdminHeader.jsx"
 import "../../stylings/admin-stylings/AdminDashboard.scss"
+import "../../stylings/admin-stylings/AdminPricing.scss"
 
 import totalCusIcon from "../../assets/icons/total-admin.png"
 import newCustomer from "../../assets/icons/add-admin.png"
 import linkAdmin from "../../assets/icons/link-admin.png"
 import activeAdmmin from "../../assets/icons/verified2.png"
 
-import crownIcon from "../../assets/icons/crown.png"
+import crownIcon from "../../assets/icons/link-admin.png"
 
 const ROLES = ['support', 'operations', 'finance', 'super_admin']
 
@@ -161,6 +162,16 @@ const AdminDashboard = function(){
                     </form>
 
                     {trackError && <p className='field-error'>{trackError}</p>}
+
+                    <section className='pricing-link-card'>
+                        <div>
+                            <h2>Pricing</h2>
+                            <p>Set delivery prices, surcharges and freight rates used for quotes and new shipments.</p>
+                        </div>
+                        <button type='button' className='manage-parcel-button' onClick={function(){ navigate('/admin/pricing') }}>
+                            Manage Pricing
+                        </button>
+                    </section>
 
                     <section>
                         <h2 className='sr-only'>Overview</h2>

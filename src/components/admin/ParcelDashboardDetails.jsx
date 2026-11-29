@@ -6,6 +6,9 @@ import { addParcelEvent, updateParcelEvent, deleteParcelEvent } from '../../api/
 import { getStoredUser, parseErrors } from '../../api/auth'
 import { formatDate, formatDateTime, getDeliveryLabel } from '../../api/shipmentDisplays.js'
 import { STATUS_LABELS, UPDATE_OPTIONS, FINAL_STATUSES, getNextStatus, canManageParcels } from './ParcelHelpers.js'
+import { parseLocation, buildLocation } from './HubLocations.js'
+
+import LocationPicker from './LocationPicker.jsx'
 
 import '../../stylings/admin-stylings/ParcelDashboardDetails.scss'
 import '../../stylings/admin-stylings/ParcelDashboardForms.scss'
@@ -14,6 +17,11 @@ const ParcelDashboardDetails = function({ parcel, onUpdate }){
 
     const canManage = canManageParcels(getStoredUser())
     const isFinal = FINAL_STATUSES.includes(parcel.status)
+
+    const locationExtras = [
+        { country: parcel.sender_country, city: parcel.sender_city },
+        { country: parcel.receiver_country, city: parcel.receiver_city }
+    ]
 
     const [activeTab, setActiveTab] = useState('Details')
     const [panel, setPanel] = useState('')
@@ -34,10 +42,11 @@ const ParcelDashboardDetails = function({ parcel, onUpdate }){
     }
 
     const openPanel = function(name){
+        const current = parseLocation(parcel.current_location, locationExtras)
         setErrors({})
         setForm({
             status: name === 'problem' ? 'exception' : getNextStatus(parcel.status),
-            location: '',
+            location: buildLocation(current.country, current.city),
             note: ''
         })
         setPanel(name)
@@ -47,13 +56,25 @@ const ParcelDashboardDetails = function({ parcel, onUpdate }){
         setForm({ ...form, [e.target.name]: e.target.value })
     }
 
+    const handleLocationChange = function(value){
+        setForm({ ...form, location: value })
+    }
+
     const handleEditChange = function(e){
         setEditForm({ ...editForm, [e.target.name]: e.target.value })
+    }
+
+    const handleEditLocationChange = function(value){
+        setEditForm({ ...editForm, location: value })
     }
 
     const handleSubmit = async function(e){
         e.preventDefault()
         if (saving) return
+        if (!parseLocation(form.location, locationExtras).country) {
+            setErrors({ location: 'Select a country' })
+            return
+        }
         setSaving(true)
         setErrors({})
         try {
@@ -125,11 +146,10 @@ const ParcelDashboardDetails = function({ parcel, onUpdate }){
 
                 <div className='form-field'>
                     <label>Location</label>
-                    <input
-                        name='location'
+                    <LocationPicker
                         value={form.location}
-                        onChange={handleFormChange}
-                        placeholder={`Current: ${parcel.current_location}`}
+                        onChange={handleLocationChange}
+                        extras={locationExtras}
                     />
                     {errors.location && <p className='field-error'>{errors.location}</p>}
                 </div>
@@ -268,11 +288,10 @@ const ParcelDashboardDetails = function({ parcel, onUpdate }){
 
                                         {isEditing ? (
                                             <div className="event-edit">
-                                                <input
-                                                    name='location'
+                                                <LocationPicker
                                                     value={editForm.location}
-                                                    onChange={handleEditChange}
-                                                    placeholder='Location'
+                                                    onChange={handleEditLocationChange}
+                                                    extras={locationExtras}
                                                 />
                                                 <textarea
                                                     name='note'
@@ -282,6 +301,7 @@ const ParcelDashboardDetails = function({ parcel, onUpdate }){
                                                     onChange={handleEditChange}
                                                     placeholder='Note'
                                                 />
+                                                {errors.location && <p className='field-error'>{errors.location}</p>}
                                                 {errors.note && <p className='field-error'>{errors.note}</p>}
                                                 <div className="event-tools">
                                                     <button type='button' onClick={saveEdit} disabled={saving}>

@@ -1,7 +1,5 @@
 
 
-
-
 @import "../Variable.scss";
 
 .parcel-details-container {
@@ -25,7 +23,7 @@
         border-bottom: 2px solid transparent;
         color: $muted-gray;
         font-family: inherit;
-        font-size: 1.3rem;
+        font-size: 1.6rem;
         font-weight: 600;
         cursor: pointer;
 
@@ -46,7 +44,7 @@
 
     h3 {
         margin: 0 0 1rem;
-        font-size: 1.4rem;
+        font-size: 1.7rem;
         font-weight: 700;
         color: $veyro-deep-teal;
     }
@@ -60,7 +58,7 @@
         align-items: center;
         gap: 1rem;
         padding: 0.45rem 0;
-        font-size: 1.25rem;
+        font-size: 1.55rem;
 
         span {
             color: $muted-gray;
@@ -104,18 +102,18 @@
         }
 
         strong {
-            font-size: 1.25rem;
+            font-size: 1.55rem;
             color: $veyro-near-black;
         }
 
         p {
             margin: 0.3rem 0;
-            font-size: 1.2rem;
+            font-size: 1.5rem;
             color: $muted-gray;
         }
 
         small {
-            font-size: 1.12rem;
+            font-size: 1.42rem;
             color: $muted-gray;
         }
 
@@ -144,7 +142,7 @@
         margin-bottom: 1rem;
         background: $veyro-soft-gray;
         border-radius: 0.5rem;
-        font-size: 1.25rem;
+        font-size: 1.55rem;
 
         span {
             color: $muted-gray;
@@ -169,13 +167,13 @@
 
         strong {
             display: block;
-            font-size: 1.25rem;
+            font-size: 1.55rem;
             color: $veyro-near-black;
         }
 
         p {
             margin: 0.3rem 0 0;
-            font-size: 1.15rem;
+            font-size: 1.45rem;
             color: $muted-gray;
         }
 
@@ -186,7 +184,7 @@
             border-radius: 0.4rem;
             color: $veyro-white;
             font-family: inherit;
-            font-size: 1.12rem;
+            font-size: 1.42rem;
             font-weight: 600;
             white-space: nowrap;
             cursor: pointer;
@@ -205,7 +203,7 @@
     }
 
     .details-section .detail-row {
-        font-size: 1.18rem;
+        font-size: 1.48rem;
     }
 
     .parcel-actions-section .parcel-action-card {
@@ -226,38 +224,38 @@
 
     .parcel-details-tabs button {
         padding: 0.85rem 0.75rem;
-        font-size: 1rem;
+        font-size: 1.3rem;
     }
 
     .parcel-details-content {
         padding: 1.25rem;
 
-        h3 { font-size: 1.15rem; }
+        h3 { font-size: 1.45rem; }
     }
 
     .details-section .detail-row {
         padding: 0.65rem 0;
-        font-size: 0.95rem;
+        font-size: 1.25rem;
     }
 
     .tracking-section .tracking-event {
         padding-bottom: 1.5rem;
 
-        strong { font-size: 1rem; }
-        p { font-size: 0.9rem; }
-        small { font-size: 0.82rem; }
+        strong { font-size: 1.3rem; }
+        p { font-size: 1.2rem; }
+        small { font-size: 1.12rem; }
     }
 
     .parcel-actions-section {
-        .action-info { font-size: 0.95rem; }
+        .action-info { font-size: 1.25rem; }
 
         .parcel-action-card {
             padding: 1rem 0;
 
-            strong { font-size: 0.95rem; }
-            p { font-size: 0.85rem; }
+            strong { font-size: 1.25rem; }
+            p { font-size: 1.15rem; }
 
-            button { font-size: 0.85rem; }
+            button { font-size: 1.15rem; }
         }
     }
 }
@@ -268,7 +266,7 @@
     }
 
     .details-section .detail-row {
-        font-size: 0.92rem;
+        font-size: 1.22rem;
         padding: 0.75rem 0;
     }
 }

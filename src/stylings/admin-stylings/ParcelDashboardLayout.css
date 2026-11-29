@@ -55,18 +55,18 @@
 .parcel-side-card h3 {
   margin: 0 0 0.9rem;
   color: #205068;
-  font-size: 1.15rem;
+  font-size: 1.45rem;
   font-weight: 700;
 }
 .parcel-side-card p {
   margin: 0.55rem 0;
   color: #6b7280;
-  font-size: 0.9rem;
+  font-size: 1.2rem;
   line-height: 1.55;
 }
 .parcel-side-card small {
   color: #6b7280;
-  font-size: 0.8rem;
+  font-size: 1.1rem;
 }
 
 .parcel-side-status {
@@ -74,7 +74,7 @@
   align-items: center;
   gap: 0.65rem;
   color: #205068;
-  font-size: 0.95rem;
+  font-size: 1.25rem;
 }
 
 .status-indicator,
@@ -112,13 +112,13 @@
     padding: 1rem;
   }
   .parcel-side-card h3 {
-    font-size: 1rem;
+    font-size: 1.3rem;
   }
   .parcel-side-card p {
-    font-size: 0.82rem;
+    font-size: 1.12rem;
   }
   .parcel-side-card small {
-    font-size: 0.75rem;
+    font-size: 1.05rem;
   }
 }
 @media (min-width: 1024px) {
@@ -137,9 +137,9 @@
     padding: 1.1rem;
   }
   .parcel-side-card h3 {
-    font-size: 1.05rem;
+    font-size: 1.35rem;
   }
   .parcel-side-card p {
-    font-size: 0.85rem;
+    font-size: 1.15rem;
   }
 }/*# sourceMappingURL=ParcelDashboardLayout.css.map */

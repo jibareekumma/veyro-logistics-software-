@@ -36,4 +36,12 @@ const deleteParcelEvent = function(trackingId, eventId){
     return authRequest(`/parcels/${encodeURIComponent(trackingId)}/events/${eventId}/`, 'DELETE', null, ADMIN_URL)
 }
 
-export { getOverview, getStaff, inviteStaff, acceptInvite, getParcel, addParcelEvent, updateParcelEvent, deleteParcelEvent }
+const getPricing = function(){
+    return authRequest('/pricing/', 'GET', null, ADMIN_URL)
+}
+
+const updatePricing = function(payload){
+    return authRequest('/pricing/', 'PATCH', payload, ADMIN_URL)
+}
+
+export { getOverview, getStaff, inviteStaff, acceptInvite, getParcel, addParcelEvent, updateParcelEvent, deleteParcelEvent, getPricing, updatePricing }

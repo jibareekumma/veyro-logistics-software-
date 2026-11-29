@@ -22,12 +22,12 @@
 }
 .parcel-lookup-error h4 {
   margin: 0;
-  font-size: 1.6rem;
+  font-size: 1.9rem;
   color: #205068;
 }
 .parcel-lookup-error p {
   margin: 0;
-  font-size: 1.25rem;
+  font-size: 1.55rem;
   color: #6b7280;
 }
 .parcel-lookup-error button {
@@ -37,14 +37,14 @@
   border-radius: 0.4rem;
   color: #ffffff;
   font-family: inherit;
-  font-size: 1.2rem;
+  font-size: 1.5rem;
   font-weight: 600;
   cursor: pointer;
 }
 
 .parcel-actions-section .action-note {
   margin: 0 0 1rem;
-  font-size: 1.2rem;
+  font-size: 1.5rem;
   line-height: 1.5;
   color: #6b7280;
 }
@@ -64,7 +64,7 @@
   gap: 0.35rem;
 }
 .parcel-inline-form .form-field label {
-  font-size: 1.15rem;
+  font-size: 1.45rem;
   font-weight: 600;
   color: #205068;
 }
@@ -78,7 +78,7 @@
   border-radius: 0.4rem;
   color: #181818;
   font-family: inherit;
-  font-size: 1.2rem;
+  font-size: 1.5rem;
   box-sizing: border-box;
   resize: vertical;
 }
@@ -90,7 +90,7 @@
 }
 .parcel-inline-form .field-error {
   margin: 0;
-  font-size: 1.1rem;
+  font-size: 1.4rem;
   color: #dc2626;
 }
 .parcel-inline-form .form-buttons {
@@ -105,7 +105,7 @@
   border-radius: 0.4rem;
   color: #ffffff;
   font-family: inherit;
-  font-size: 1.15rem;
+  font-size: 1.45rem;
   font-weight: 600;
   cursor: pointer;
 }
@@ -124,7 +124,7 @@
 
 .tracking-section .field-error {
   margin: 0 0 0.6rem;
-  font-size: 1.1rem;
+  font-size: 1.4rem;
   color: #dc2626;
 }
 .tracking-section .tracking-event .event-body {
@@ -149,7 +149,7 @@
   border-radius: 0.35rem;
   color: #205068;
   font-family: inherit;
-  font-size: 1.1rem;
+  font-size: 1.4rem;
   font-weight: 600;
   cursor: pointer;
 }
@@ -168,6 +168,7 @@
   margin-top: 0.4rem;
 }
 .tracking-section .event-edit input,
+.tracking-section .event-edit select,
 .tracking-section .event-edit textarea {
   width: 100%;
   padding: 0.5rem 0.6rem;
@@ -176,11 +177,12 @@
   border-radius: 0.35rem;
   color: #181818;
   font-family: inherit;
-  font-size: 1.15rem;
+  font-size: 1.45rem;
   box-sizing: border-box;
   resize: vertical;
 }
 .tracking-section .event-edit input:focus,
+.tracking-section .event-edit select:focus,
 .tracking-section .event-edit textarea:focus {
   outline: none;
   border-color: #58d0e8;
@@ -188,39 +190,40 @@
 
 @media (min-width: 768px) {
   .parcel-lookup-error h4 {
-    font-size: 1.3rem;
+    font-size: 1.6rem;
   }
   .parcel-lookup-error p {
-    font-size: 0.95rem;
+    font-size: 1.25rem;
   }
   .parcel-lookup-error button {
-    font-size: 0.9rem;
+    font-size: 1.2rem;
   }
   .parcel-actions-section .action-note {
-    font-size: 0.9rem;
+    font-size: 1.2rem;
   }
   .parcel-inline-form .form-field label {
-    font-size: 0.85rem;
+    font-size: 1.15rem;
   }
   .parcel-inline-form .form-field input,
   .parcel-inline-form .form-field select,
   .parcel-inline-form .form-field textarea {
-    font-size: 0.9rem;
+    font-size: 1.2rem;
   }
   .parcel-inline-form .field-error {
-    font-size: 0.8rem;
+    font-size: 1.1rem;
   }
   .parcel-inline-form .form-buttons button {
-    font-size: 0.85rem;
+    font-size: 1.15rem;
   }
   .tracking-section .field-error {
-    font-size: 0.8rem;
+    font-size: 1.1rem;
   }
   .tracking-section .event-tools button {
-    font-size: 0.8rem;
+    font-size: 1.1rem;
   }
   .tracking-section .event-edit input,
+  .tracking-section .event-edit select,
   .tracking-section .event-edit textarea {
-    font-size: 0.88rem;
+    font-size: 1.18rem;
   }
 }/*# sourceMappingURL=ParcelDashboardForms.css.map */

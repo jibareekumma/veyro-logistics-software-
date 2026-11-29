@@ -1,6 +1,5 @@
 
 
-
 import Landing from "./components/auths/Landing"
 import Register from "./components/auths/Register";
 import Login from "./components/auths/Login";
@@ -26,6 +25,7 @@ import Support from "./components/support/Support";
 
 import AdminRoute from "./components/admin/AdminRoute";
 import AdminDashboard from "./components/admin/AdminDashboard";
+import AdminPricing from "./components/admin/AdminPricing";
 import AcceptInvite from "./components/admin/AcceptInvite";
 
 import ParcelDashboard from "./components/admin/ParcelDashboard";
@@ -61,6 +61,7 @@ function App() {
          <Route path = '/support' element = {<ProtectedRoute><Support/></ProtectedRoute>} />
 
          <Route path = '/admin' element = {<AdminRoute><AdminDashboard/></AdminRoute>} />
+         <Route path = '/admin/pricing' element = {<AdminRoute><AdminPricing/></AdminRoute>} />
          <Route path = '/accept-invite/:token' element = {<AcceptInvite/>} />
          <Route path = '/parcel-dashboard/:trackingId' element = {<AdminRoute><ParcelDashboard/></AdminRoute>} />
 

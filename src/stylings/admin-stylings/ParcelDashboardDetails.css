@@ -27,7 +27,7 @@
   border-bottom: 2px solid transparent;
   color: #6b7280;
   font-family: inherit;
-  font-size: 1.3rem;
+  font-size: 1.6rem;
   font-weight: 600;
   cursor: pointer;
 }
@@ -45,7 +45,7 @@
 }
 .parcel-details-content h3 {
   margin: 0 0 1rem;
-  font-size: 1.4rem;
+  font-size: 1.7rem;
   font-weight: 700;
   color: #205068;
 }
@@ -56,7 +56,7 @@
   align-items: center;
   gap: 1rem;
   padding: 0.45rem 0;
-  font-size: 1.25rem;
+  font-size: 1.55rem;
 }
 .details-section .detail-row span {
   color: #6b7280;
@@ -93,16 +93,16 @@
   background: #e5e7eb;
 }
 .tracking-section .tracking-event strong {
-  font-size: 1.25rem;
+  font-size: 1.55rem;
   color: #181818;
 }
 .tracking-section .tracking-event p {
   margin: 0.3rem 0;
-  font-size: 1.2rem;
+  font-size: 1.5rem;
   color: #6b7280;
 }
 .tracking-section .tracking-event small {
-  font-size: 1.12rem;
+  font-size: 1.42rem;
   color: #6b7280;
 }
 .tracking-section .tracking-event.completed .event-dot, .tracking-section .tracking-event.active .event-dot {
@@ -120,7 +120,7 @@
   margin-bottom: 1rem;
   background: #e5e7eb;
   border-radius: 0.5rem;
-  font-size: 1.25rem;
+  font-size: 1.55rem;
 }
 .parcel-actions-section .action-info span {
   color: #6b7280;
@@ -141,12 +141,12 @@
 }
 .parcel-actions-section .parcel-action-card strong {
   display: block;
-  font-size: 1.25rem;
+  font-size: 1.55rem;
   color: #181818;
 }
 .parcel-actions-section .parcel-action-card p {
   margin: 0.3rem 0 0;
-  font-size: 1.15rem;
+  font-size: 1.45rem;
   color: #6b7280;
 }
 .parcel-actions-section .parcel-action-card button {
@@ -156,7 +156,7 @@
   border-radius: 0.4rem;
   color: #ffffff;
   font-family: inherit;
-  font-size: 1.12rem;
+  font-size: 1.42rem;
   font-weight: 600;
   white-space: nowrap;
   cursor: pointer;
@@ -170,7 +170,7 @@
     padding: 0.85rem;
   }
   .details-section .detail-row {
-    font-size: 1.18rem;
+    font-size: 1.48rem;
   }
   .parcel-actions-section .parcel-action-card {
     align-items: flex-start;
@@ -186,44 +186,44 @@
   }
   .parcel-details-tabs button {
     padding: 0.85rem 0.75rem;
-    font-size: 1rem;
+    font-size: 1.3rem;
   }
   .parcel-details-content {
     padding: 1.25rem;
   }
   .parcel-details-content h3 {
-    font-size: 1.15rem;
+    font-size: 1.45rem;
   }
   .details-section .detail-row {
     padding: 0.65rem 0;
-    font-size: 0.95rem;
+    font-size: 1.25rem;
   }
   .tracking-section .tracking-event {
     padding-bottom: 1.5rem;
   }
   .tracking-section .tracking-event strong {
-    font-size: 1rem;
+    font-size: 1.3rem;
   }
   .tracking-section .tracking-event p {
-    font-size: 0.9rem;
+    font-size: 1.2rem;
   }
   .tracking-section .tracking-event small {
-    font-size: 0.82rem;
+    font-size: 1.12rem;
   }
   .parcel-actions-section .action-info {
-    font-size: 0.95rem;
+    font-size: 1.25rem;
   }
   .parcel-actions-section .parcel-action-card {
     padding: 1rem 0;
   }
   .parcel-actions-section .parcel-action-card strong {
-    font-size: 0.95rem;
+    font-size: 1.25rem;
   }
   .parcel-actions-section .parcel-action-card p {
-    font-size: 0.85rem;
+    font-size: 1.15rem;
   }
   .parcel-actions-section .parcel-action-card button {
-    font-size: 0.85rem;
+    font-size: 1.15rem;
   }
 }
 @media (min-width: 1024px) {
@@ -231,7 +231,7 @@
     padding: 1.35rem;
   }
   .details-section .detail-row {
-    font-size: 0.92rem;
+    font-size: 1.22rem;
     padding: 0.75rem 0;
   }
 }/*# sourceMappingURL=ParcelDashboardDetails.css.map */
