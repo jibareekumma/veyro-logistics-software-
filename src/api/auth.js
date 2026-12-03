@@ -119,7 +119,14 @@ const refreshAccessToken = async function(){
     }
 }
 
+const redirectToLogin = function(){
+    if (window.location.pathname !== '/login') {
+        window.location.replace('/login')
+    }
+}
+
 const authRequest = async function(path, method, body, base = API_URL){
+    const hadSession = hasSession()
     try {
         return await request(path, method, body, getAccessToken(), base)
     } catch (error) {
@@ -128,9 +135,20 @@ const authRequest = async function(path, method, body, base = API_URL){
         }
         const newToken = await refreshAccessToken()
         if (!newToken) {
+            if (hadSession && !hasSession()) {
+                redirectToLogin()
+            }
             throw error
         }
-        return request(path, method, body, newToken, base)
+        try {
+            return await request(path, method, body, newToken, base)
+        } catch (retryError) {
+            if (retryError.status === 401 && hadSession) {
+                clearSession()
+                redirectToLogin()
+            }
+            throw retryError
+        }
     }
 }
 

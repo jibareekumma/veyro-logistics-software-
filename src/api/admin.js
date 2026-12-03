@@ -44,4 +44,37 @@ const updatePricing = function(payload){
     return authRequest('/pricing/', 'PATCH', payload, ADMIN_URL)
 }
 
-export { getOverview, getStaff, inviteStaff, acceptInvite, getParcel, addParcelEvent, updateParcelEvent, deleteParcelEvent, getPricing, updatePricing }
+const getCustomers = function(params){
+    const query = new URLSearchParams(params || {}).toString()
+    return authRequest(`/customers/${query ? `?${query}` : ''}`, 'GET', null, ADMIN_URL)
+}
+
+const getCustomerStats = function(){
+    return authRequest('/customers/stats/', 'GET', null, ADMIN_URL)
+}
+
+const getCustomer = function(id){
+    return authRequest(`/customers/${id}/`, 'GET', null, ADMIN_URL)
+}
+
+const getCustomerShipments = function(id){
+    return authRequest(`/customers/${id}/shipments/`, 'GET', null, ADMIN_URL)
+}
+
+const suspendCustomer = function(id){
+    return authRequest(`/customers/${id}/suspend/`, 'POST', null, ADMIN_URL)
+}
+
+const activateCustomer = function(id){
+    return authRequest(`/customers/${id}/activate/`, 'POST', null, ADMIN_URL)
+}
+
+const deleteCustomer = function(id){
+    return authRequest(`/customers/${id}/`, 'DELETE', null, ADMIN_URL)
+}
+
+const notifyCustomer = function(id, payload){
+    return authRequest(`/customers/${id}/notify/`, 'POST', payload, ADMIN_URL)
+}
+
+export { getOverview, getStaff, inviteStaff, acceptInvite, getParcel, addParcelEvent, updateParcelEvent, deleteParcelEvent, getPricing, updatePricing, getCustomers, getCustomerStats, getCustomer, getCustomerShipments, suspendCustomer, activateCustomer, deleteCustomer, notifyCustomer }

@@ -15,6 +15,8 @@ import notificationIcon from "../../assets/icons/bell-icon.png"
 import profileIcon from "../../assets/icons/user_icon.png"
 import dashboardIcon from "../../assets/icons/dashboard-icon.png"
 
+
+
 const NAV_ITEMS = [
     { label: 'Dashboard', to: '/admin',
        icon: dashboardIcon,
@@ -34,7 +36,8 @@ const NAV_ITEMS = [
      },
     { label: 'Profile', to: '/admin/profile',
         icon: profileIcon,
-     }
+     },
+     
 ]
 
 const getLinkClass = function({ isActive }){

@@ -28,6 +28,8 @@ import AdminDashboard from "./components/admin/AdminDashboard";
 import AdminPricing from "./components/admin/AdminPricing";
 import AcceptInvite from "./components/admin/AcceptInvite";
 
+import CustomerManagement from "./components/admin/CustomerManagement";
+
 import ParcelDashboard from "./components/admin/ParcelDashboard";
 
 
@@ -65,6 +67,7 @@ function App() {
          <Route path = '/accept-invite/:token' element = {<AcceptInvite/>} />
          <Route path = '/parcel-dashboard/:trackingId' element = {<AdminRoute><ParcelDashboard/></AdminRoute>} />
 
+         <Route path = '/admin/customers' element = {<AdminRoute><CustomerManagement/></AdminRoute>} />
          <Route path = '*' element = {<NotFound/>} />
 
       </Routes>
