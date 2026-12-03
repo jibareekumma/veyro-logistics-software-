@@ -16,6 +16,26 @@ const inviteStaff = function(payload){
     return authRequest('/staff/', 'POST', payload, ADMIN_URL)
 }
 
+const updateStaff = function(id, payload){
+    return authRequest(`/staff/${id}/`, 'PATCH', payload, ADMIN_URL)
+}
+
+const suspendStaff = function(id){
+    return authRequest(`/staff/${id}/suspend/`, 'POST', null, ADMIN_URL)
+}
+
+const activateStaff = function(id){
+    return authRequest(`/staff/${id}/activate/`, 'POST', null, ADMIN_URL)
+}
+
+const reinviteStaff = function(id){
+    return authRequest(`/staff/${id}/invite/`, 'POST', null, ADMIN_URL)
+}
+
+const deleteStaff = function(id){
+    return authRequest(`/staff/${id}/`, 'DELETE', null, ADMIN_URL)
+}
+
 const acceptInvite = function(payload){
     return authRequest('/accept-invite/', 'POST', payload, ADMIN_URL)
 }
@@ -77,4 +97,4 @@ const notifyCustomer = function(id, payload){
     return authRequest(`/customers/${id}/notify/`, 'POST', payload, ADMIN_URL)
 }
 
-export { getOverview, getStaff, inviteStaff, acceptInvite, getParcel, addParcelEvent, updateParcelEvent, deleteParcelEvent, getPricing, updatePricing, getCustomers, getCustomerStats, getCustomer, getCustomerShipments, suspendCustomer, activateCustomer, deleteCustomer, notifyCustomer }
+export { getOverview, getStaff, inviteStaff, updateStaff, suspendStaff, activateStaff, reinviteStaff, deleteStaff, acceptInvite, getParcel, addParcelEvent, updateParcelEvent, deleteParcelEvent, getPricing, updatePricing, getCustomers, getCustomerStats, getCustomer, getCustomerShipments, suspendCustomer, activateCustomer, deleteCustomer, notifyCustomer }
