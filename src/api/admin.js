@@ -1,5 +1,6 @@
 
 
+
 import { API_BASE, authRequest } from './auth'
 
 const ADMIN_URL = `${API_BASE}/admin`
@@ -97,4 +98,25 @@ const notifyCustomer = function(id, payload){
     return authRequest(`/customers/${id}/notify/`, 'POST', payload, ADMIN_URL)
 }
 
-export { getOverview, getStaff, inviteStaff, updateStaff, suspendStaff, activateStaff, reinviteStaff, deleteStaff, acceptInvite, getParcel, addParcelEvent, updateParcelEvent, deleteParcelEvent, getPricing, updatePricing, getCustomers, getCustomerStats, getCustomer, getCustomerShipments, suspendCustomer, activateCustomer, deleteCustomer, notifyCustomer }
+const getTickets = function(params){
+    const query = new URLSearchParams(params || {}).toString()
+    return authRequest(`/tickets/${query ? `?${query}` : ''}`, 'GET', null, ADMIN_URL)
+}
+
+const getTicketStats = function(){
+    return authRequest('/tickets/stats/', 'GET', null, ADMIN_URL)
+}
+
+const getTicket = function(ticketId){
+    return authRequest(`/tickets/${encodeURIComponent(ticketId)}/`, 'GET', null, ADMIN_URL)
+}
+
+const replyTicket = function(ticketId, payload){
+    return authRequest(`/tickets/${encodeURIComponent(ticketId)}/reply/`, 'POST', payload, ADMIN_URL)
+}
+
+const updateTicketStatus = function(ticketId, status){
+    return authRequest(`/tickets/${encodeURIComponent(ticketId)}/status/`, 'POST', { status: status }, ADMIN_URL)
+}
+
+export { getOverview, getStaff, inviteStaff, updateStaff, suspendStaff, activateStaff, reinviteStaff, deleteStaff, acceptInvite, getParcel, addParcelEvent, updateParcelEvent, deleteParcelEvent, getPricing, updatePricing, getCustomers, getCustomerStats, getCustomer, getCustomerShipments, suspendCustomer, activateCustomer, deleteCustomer, notifyCustomer, getTickets, getTicketStats, getTicket, replyTicket, updateTicketStatus }

@@ -1,0 +1,100 @@
+@font-face {
+  font-family: fira-sans;
+  src: url(fonts/FiraSans-Regular.ttf);
+}
+@font-face {
+  font-family: bebas-nue;
+  src: url(fonts/BebasNeue-Regular.ttf);
+}
+.admin-notifications-container .notification-tabs {
+  display: flex;
+  gap: 0.6rem;
+}
+.admin-notifications-container .notification-tabs .tab {
+  padding: 0.6rem 1.4rem;
+  background: #ffffff;
+  border: 1px solid rgba(88, 208, 232, 0.3);
+  border-radius: 2rem;
+  font-family: inherit;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #205068;
+  cursor: pointer;
+}
+.admin-notifications-container .notification-tabs .tab:hover {
+  background: rgba(88, 208, 232, 0.1);
+}
+.admin-notifications-container .notification-tabs .tab.active {
+  background: rgba(88, 208, 232, 0.2);
+  border-color: #58d0e8;
+}
+.admin-notifications-container .notification-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.admin-notifications-container .notification-list .notification-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  width: 100%;
+  padding: 1.1rem 1rem;
+  box-sizing: border-box;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+.admin-notifications-container .notification-list .notification-item .item-marker {
+  width: 0.9rem;
+  height: 0.9rem;
+  min-width: 0.9rem;
+  margin-top: 0.5rem;
+  border-radius: 50%;
+  background: transparent;
+}
+.admin-notifications-container .notification-list .notification-item .item-body {
+  flex: 1;
+  min-width: 0;
+}
+.admin-notifications-container .notification-list .notification-item .item-body h5 {
+  margin: 0 0 0.35rem;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #205068;
+}
+.admin-notifications-container .notification-list .notification-item .item-body p {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.5;
+  color: #6b7280;
+  overflow-wrap: anywhere;
+}
+.admin-notifications-container .notification-list .notification-item .item-body .item-tag {
+  display: inline-block;
+  margin-top: 0.7rem;
+  padding: 0.25rem 0.7rem;
+  background: #e3eefb;
+  color: #3b6ea5;
+  border-radius: 0.5rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+.admin-notifications-container .notification-list .notification-item .item-time {
+  font-size: 1.1rem;
+  color: #6b7280;
+  white-space: nowrap;
+}
+.admin-notifications-container .notification-list .notification-item.unread {
+  background: rgba(88, 208, 232, 0.08);
+  border-color: rgba(88, 208, 232, 0.5);
+}
+.admin-notifications-container .notification-list .notification-item.unread .item-marker {
+  background: #c2410c;
+}
+.admin-notifications-container .notification-list .notification-item:hover {
+  border-color: #58d0e8;
+}/*# sourceMappingURL=AdminNotifications.css.map */

@@ -1,0 +1,113 @@
+
+
+@import "../Variable.scss";
+
+.admin-notifications-container {
+
+  .notification-tabs {
+    display: flex;
+    gap: 0.6rem;
+
+    .tab {
+      padding: 0.6rem 1.4rem;
+      background: $veyro-white;
+      border: 1px solid rgba($veyro-bright-cyan, 0.3);
+      border-radius: 2rem;
+      font-family: inherit;
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: $veyro-deep-teal;
+      cursor: pointer;
+
+      &:hover {
+        background: rgba($veyro-bright-cyan, 0.1);
+      }
+
+      &.active {
+        background: rgba($veyro-bright-cyan, 0.2);
+        border-color: $veyro-bright-cyan;
+      }
+    }
+  }
+
+  .notification-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+
+    .notification-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      width: 100%;
+      padding: 1.1rem 1rem;
+      box-sizing: border-box;
+      background: $veyro-white;
+      border: 1px solid $veyro-soft-gray;
+      border-radius: 0.75rem;
+      font-family: inherit;
+      text-align: left;
+      cursor: pointer;
+      transition: 0.2s ease;
+
+      .item-marker {
+        width: 0.9rem;
+        height: 0.9rem;
+        min-width: 0.9rem;
+        margin-top: 0.5rem;
+        border-radius: 50%;
+        background: transparent;
+      }
+
+      .item-body {
+        flex: 1;
+        min-width: 0;
+
+        h5 {
+          margin: 0 0 0.35rem;
+          font-size: 1.4rem;
+          font-weight: 700;
+          color: $veyro-deep-teal;
+        }
+
+        p {
+          margin: 0;
+          font-size: 1.25rem;
+          line-height: 1.5;
+          color: $muted-gray;
+          overflow-wrap: anywhere;
+        }
+
+        .item-tag {
+          display: inline-block;
+          margin-top: 0.7rem;
+          padding: 0.25rem 0.7rem;
+          background: $status-processing-bg;
+          color: $status-processing-text;
+          border-radius: 0.5rem;
+          font-size: 1.05rem;
+          font-weight: 600;
+        }
+      }
+
+      .item-time {
+        font-size: 1.1rem;
+        color: $muted-gray;
+        white-space: nowrap;
+      }
+
+      &.unread {
+        background: rgba($veyro-bright-cyan, 0.08);
+        border-color: rgba($veyro-bright-cyan, 0.5);
+
+        .item-marker {
+          background: $status-attention-text;
+        }
+      }
+
+      &:hover {
+        border-color: $veyro-bright-cyan;
+      }
+    }
+  }
+}

@@ -1,0 +1,312 @@
+
+
+@import "../Variable.scss";
+
+.admin-profile-container {
+
+  .edit-icon {
+    width: 1.6rem;
+    height: 1.6rem;
+    filter: $filter-white;
+  }
+
+  .capitalize {
+    text-transform: capitalize;
+  }
+
+  .profile-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.5rem 1rem;
+    background: $veyro-white;
+    border: 1px solid $veyro-soft-gray;
+    border-radius: 0.75rem;
+    text-align: center;
+
+    .avatar-wrap {
+      position: relative;
+      width: 10rem;
+      height: 10rem;
+
+      > img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 2px solid $veyro-soft-gray;
+      }
+
+      .avatar-edit {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 3rem;
+        height: 3rem;
+        background: $veyro-bright-cyan;
+        border: 2px solid $veyro-white;
+        border-radius: 50%;
+        cursor: pointer;
+
+        img {
+          width: 1.6rem;
+          height: 1.6rem;
+          object-fit: contain;
+          filter: $filter-white;
+        }
+      }
+    }
+
+    .profile-identity {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.4rem;
+
+      h5 {
+        margin: 0;
+        font-size: 1.9rem;
+        font-weight: 700;
+        color: $veyro-near-black;
+      }
+
+      p {
+        margin: 0;
+        font-size: 1.3rem;
+        color: $muted-gray;
+      }
+
+      .field-error {
+        color: $status-attention-text;
+      }
+    }
+  }
+
+  .profile-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .profile-panel {
+    padding: 1.25rem;
+    background: $veyro-white;
+    border: 1px solid $veyro-soft-gray;
+    border-radius: 0.75rem;
+
+    h3 {
+      margin: 0 0 0.5rem;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: $veyro-deep-teal;
+    }
+
+    .permission-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      margin: 0.5rem 0 0;
+      padding: 0;
+      list-style: none;
+
+      li {
+        position: relative;
+        padding-left: 1.6rem;
+        font-size: 1.3rem;
+        color: $veyro-near-black;
+
+        &::before {
+          content: "";
+          position: absolute;
+          left: 0;
+          top: 0.55rem;
+          width: 0.7rem;
+          height: 0.7rem;
+          border-radius: 50%;
+          background: $veyro-bright-cyan;
+        }
+      }
+    }
+  }
+
+  .quick-links {
+
+    h3 {
+      margin: 0 0 0.75rem;
+      font-size: 1.7rem;
+      font-weight: 700;
+      color: $veyro-deep-teal;
+    }
+
+    .quick-links-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+    }
+
+    .quick-link {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1rem;
+      background: $veyro-white;
+      border: 1px solid $veyro-soft-gray;
+      border-radius: 0.75rem;
+      cursor: pointer;
+      transition: 0.2s ease;
+
+      .quick-link-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 3.6rem;
+        height: 3.6rem;
+        flex-shrink: 0;
+        border-radius: 50%;
+        background: rgba($veyro-bright-cyan, 0.12);
+      }
+
+      .quick-link-texts {
+        flex: 1;
+        min-width: 0;
+
+        h5 {
+          margin: 0 0 0.3rem;
+          font-size: 1.4rem;
+          font-weight: 700;
+          color: $veyro-deep-teal;
+        }
+
+        p {
+          margin: 0;
+          font-size: 1.15rem;
+          color: $muted-gray;
+        }
+      }
+
+      .badge {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 2rem;
+        height: 2rem;
+        padding: 0 0.4rem;
+        box-sizing: border-box;
+        background: $status-attention-text;
+        color: $veyro-white;
+        font-size: 1.1rem;
+        font-weight: 700;
+        border-radius: 1rem;
+      }
+
+      .arrow {
+        width: 1.3rem;
+        height: 1.3rem;
+        object-fit: contain;
+      }
+
+      &:hover {
+        border-color: $veyro-bright-cyan;
+      }
+    }
+  }
+
+  .security-card {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1.25rem;
+    background: rgba($veyro-bright-cyan, 0.1);
+    border: 1px solid rgba($veyro-bright-cyan, 0.2);
+    border-radius: 0.75rem;
+
+    .security-texts {
+      flex: 1;
+      min-width: 16rem;
+
+      h5 {
+        margin: 0 0 0.3rem;
+        font-size: 1.4rem;
+        font-weight: 700;
+        color: $veyro-deep-teal;
+      }
+
+      p {
+        margin: 0;
+        font-size: 1.2rem;
+        color: $muted-gray;
+      }
+    }
+
+    button {
+      padding: 0.8rem 1.4rem;
+      background: $veyro-deep-teal;
+      border: none;
+      border-radius: 0.5rem;
+      color: $veyro-white;
+      font-family: inherit;
+      font-size: 1.25rem;
+      font-weight: 600;
+      cursor: pointer;
+
+      &:hover {
+        background: darken($veyro-deep-teal, 8%);
+      }
+    }
+  }
+
+  .logout-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+    padding: 1rem;
+    background: $veyro-white;
+    border: 1px solid $veyro-soft-gray;
+    border-radius: 0.6rem;
+    font-family: inherit;
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: $veyro-deep-teal;
+    cursor: pointer;
+    transition: 0.2s ease;
+
+    &:hover {
+      background: $veyro-deep-teal;
+      border-color: $veyro-deep-teal;
+      color: $veyro-white;
+
+      .small-icons {
+        filter: $filter-white;
+      }
+    }
+  }
+
+  @include tablet {
+
+    .profile-card {
+      flex-direction: row;
+      text-align: left;
+      padding: 1.5rem;
+      gap: 1.75rem;
+
+      .profile-identity {
+        align-items: flex-start;
+      }
+    }
+
+    .profile-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .quick-links .quick-links-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+}

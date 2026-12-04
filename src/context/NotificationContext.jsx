@@ -3,7 +3,7 @@
 import { createContext, useContext, useEffect, useRef, useState } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 
-import { hasSession } from '../api/auth'
+import { hasSession, getStoredUser } from '../api/auth'
 import { getNotifications, markNotificationRead, markAllNotificationsRead } from '../api/notifications'
 import NotificationToasts from '../components/notifications/NotificationToasts'
 
@@ -124,9 +124,11 @@ const NotificationProvider = function({ children }){
     }
 
     const openToast = function(id){
+        const user = getStoredUser()
+        const isStaff = Boolean(user && user.role && user.role !== 'customer')
         markRead(id)
         dismissToast(id)
-        navigate('/notifications')
+        navigate(isStaff ? '/admin/notifications' : '/notifications')
     }
 
     useEffect(function(){

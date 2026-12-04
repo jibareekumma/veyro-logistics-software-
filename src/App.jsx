@@ -33,6 +33,10 @@ import StaffManagement from "./components/admin/StaffManagement";
 
 import ParcelDashboard from "./components/admin/ParcelDashboard";
 
+import AdminSupport from "./components/admin/AdminSupport";
+import AdminNotifications from "./components/admin/AdminNotifications";
+import AdminProfile from "./components/admin/AdminProfile";
+
 
 import {Routes, Route} from "react-router-dom";
 
@@ -70,6 +74,9 @@ function App() {
 
          <Route path = '/admin/customers' element = {<AdminRoute><CustomerManagement/></AdminRoute>} />
          <Route path = '/admin/staff' element = {<AdminRoute><StaffManagement/></AdminRoute>} />
+         <Route path = '/admin/support' element = {<AdminRoute><AdminSupport/></AdminRoute>} />
+         <Route path = '/admin/notifications' element = {<AdminRoute><AdminNotifications/></AdminRoute>} />
+         <Route path = '/admin/profile' element = {<AdminRoute><AdminProfile/></AdminRoute>} />
          <Route path = '*' element = {<NotFound/>} />
 
       </Routes>

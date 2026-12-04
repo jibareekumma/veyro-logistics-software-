@@ -1,0 +1,144 @@
+@font-face {
+  font-family: fira-sans;
+  src: url(fonts/FiraSans-Regular.ttf);
+}
+@font-face {
+  font-family: bebas-nue;
+  src: url(fonts/BebasNeue-Regular.ttf);
+}
+.support-management-container .needs-reply {
+  display: inline-block;
+  width: -moz-fit-content;
+  width: fit-content;
+  margin-left: 0.5rem;
+  padding: 0.1rem 0.55rem;
+  border-radius: 0.4rem;
+  background: #ffedd5;
+  color: #c2410c;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+.support-management-container .admin-list-info .needs-reply {
+  margin-left: 0;
+}
+.support-management-container .ticket-customer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+.support-management-container .ticket-customer small {
+  font-size: 1.1rem;
+  color: #6b7280;
+}
+.support-management-container .subject-cell {
+  max-width: 22rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.support-management-container .ticket-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.support-management-container .ticket-subject {
+  font-size: 1.5rem;
+  color: #205068;
+}
+.support-management-container .tracking-link {
+  padding: 0;
+  background: none;
+  border: none;
+  font-family: inherit;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #205068;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.support-management-container .ticket-description {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 1rem;
+  background: #f8f8f8;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+}
+.support-management-container .ticket-description span {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #6b7280;
+}
+.support-management-container .ticket-description p {
+  color: #181818;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.support-management-container .thread {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.support-management-container .thread .thread-empty {
+  text-align: center;
+}
+.support-management-container .thread .message {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  max-width: 90%;
+  padding: 0.8rem 1rem;
+  border-radius: 0.6rem;
+}
+.support-management-container .thread .message .message-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.support-management-container .thread .message .message-head strong {
+  font-size: 1.2rem;
+  color: #205068;
+}
+.support-management-container .thread .message .message-head small {
+  font-size: 1.1rem;
+  color: #6b7280;
+}
+.support-management-container .thread .message p {
+  color: #181818;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.support-management-container .thread .message.staff {
+  align-self: flex-end;
+  background: rgba(88, 208, 232, 0.15);
+  border: 1px solid rgba(88, 208, 232, 0.35);
+}
+.support-management-container .thread .message.customer {
+  align-self: flex-start;
+  background: #f8f8f8;
+  border: 1px solid #e5e7eb;
+}
+.support-management-container .status-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+.support-management-container .status-actions button {
+  padding: 0.7rem 1.1rem;
+  background: #ffffff;
+  border: 1px solid #58d0e8;
+  border-radius: 0.5rem;
+  font-family: inherit;
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #205068;
+  cursor: pointer;
+}
+.support-management-container .status-actions button:hover:not(:disabled) {
+  background: rgba(88, 208, 232, 0.12);
+}
+.support-management-container .status-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}/*# sourceMappingURL=AdminSupport.css.map */

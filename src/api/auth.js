@@ -164,6 +164,16 @@ const getCurrentUser = function(){
     return authRequest('/me/', 'GET', null)
 }
 
+const updateProfile = async function(payload){
+    const user = await authRequest('/me/', 'PATCH', payload)
+    updateStoredUser(user)
+    return user
+}
+
+const changePassword = function(payload){
+    return authRequest('/password/', 'POST', payload)
+}
+
 const uploadAvatar = async function(file){
     const formData = new FormData()
     formData.append('avatar', file)
@@ -182,4 +192,4 @@ const logoutUser = function(){
     clearSession()
 }
 
-export { API_BASE, authRequest, registerUser, loginUser, getCurrentUser, uploadAvatar, removeAvatar, updateStoredUser, saveSession, clearSession, getAccessToken, hasSession, getStoredUser, logoutUser, parseErrors }
+export { API_BASE, authRequest, registerUser, loginUser, getCurrentUser, updateProfile, changePassword, uploadAvatar, removeAvatar, updateStoredUser, saveSession, clearSession, getAccessToken, hasSession, getStoredUser, logoutUser, parseErrors }

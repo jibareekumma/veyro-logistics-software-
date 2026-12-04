@@ -1,0 +1,165 @@
+
+
+@import "../Variable.scss";
+
+.support-management-container {
+
+  .needs-reply {
+    display: inline-block;
+    width: fit-content;
+    margin-left: 0.5rem;
+    padding: 0.1rem 0.55rem;
+    border-radius: 0.4rem;
+    background: $status-attention-bg;
+    color: $status-attention-text;
+    font-size: 1.05rem;
+    font-weight: 600;
+  }
+
+  .admin-list-info .needs-reply {
+    margin-left: 0;
+  }
+
+  .ticket-customer {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+
+    small {
+      font-size: 1.1rem;
+      color: $muted-gray;
+    }
+  }
+
+  .subject-cell {
+    max-width: 22rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .ticket-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .ticket-subject {
+    font-size: 1.5rem;
+    color: $veyro-deep-teal;
+  }
+
+  .tracking-link {
+    padding: 0;
+    background: none;
+    border: none;
+    font-family: inherit;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: $veyro-deep-teal;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  .ticket-description {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    padding: 1rem;
+    background: $veyro-off-white;
+    border: 1px solid $veyro-soft-gray;
+    border-radius: 0.5rem;
+
+    span {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: $muted-gray;
+    }
+
+    p {
+      color: $veyro-near-black;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+  }
+
+  .thread {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+
+    .thread-empty {
+      text-align: center;
+    }
+
+    .message {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      max-width: 90%;
+      padding: 0.8rem 1rem;
+      border-radius: 0.6rem;
+
+      .message-head {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+
+        strong {
+          font-size: 1.2rem;
+          color: $veyro-deep-teal;
+        }
+
+        small {
+          font-size: 1.1rem;
+          color: $muted-gray;
+        }
+      }
+
+      p {
+        color: $veyro-near-black;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+      }
+
+      &.staff {
+        align-self: flex-end;
+        background: rgba($veyro-bright-cyan, 0.15);
+        border: 1px solid rgba($veyro-bright-cyan, 0.35);
+      }
+
+      &.customer {
+        align-self: flex-start;
+        background: $veyro-off-white;
+        border: 1px solid $veyro-soft-gray;
+      }
+    }
+  }
+
+  .status-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+
+    button {
+      padding: 0.7rem 1.1rem;
+      background: $veyro-white;
+      border: 1px solid $veyro-bright-cyan;
+      border-radius: 0.5rem;
+      font-family: inherit;
+      font-size: 1.25rem;
+      font-weight: 500;
+      color: $veyro-deep-teal;
+      cursor: pointer;
+
+      &:hover:not(:disabled) {
+        background: rgba($veyro-bright-cyan, 0.12);
+      }
+
+      &:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+      }
+    }
+  }
+}
